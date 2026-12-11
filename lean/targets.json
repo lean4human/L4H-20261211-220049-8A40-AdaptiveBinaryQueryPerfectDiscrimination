@@ -24,6 +24,30 @@
           "value": "此题问在保留一次依测量结果而定的一比特查询及完美判别的条件下，能否超过原作者构造达到的态数。"
         }
       },
+      "review": {
+        "boundary_cases": "A positive dimension excludes a zero-dimensional experiment, requires at least two labels when the threshold is exceeded, and forces a nonempty outcome type through the identity-sum condition. The unique state in dimension one cannot supply the required distinct labels.",
+        "correspondence": {
+          "conclusion": "The target asserts the existence of a strategy with weighted success probability equal to one. This is the affirmative proposition corresponding to the authors’ question.",
+          "correspondence": "A strategy yields two guesses in disjoint cells at each outcome. In the reverse direction, a partition placing any two distinct guesses in separate cells recovers the strategy, and linearity of the trace gives the same success sum.",
+          "definitions": "Equations Two, Five and Twelve define the binary partition, its dependence on the measurement outcome, and the success probability. The supplemental ensemble model constrains the interpretation of distinct states.",
+          "hypotheses": "The positive natural dimension, strictly larger state count, positive normalized priors, distinct density operators and finite normalized measurement encode the set of possible ensemble preparations and allowed strategies.",
+          "reviewer": "site-review-XUB9j8aVVgihzofYoiZ7MJcjzYaJl5MBNp2iKMN-rPU",
+          "scope": "The target covers every positive dimension as a possible witness and allows mixed and orthogonal states. It addresses the threshold-existence question from page five.",
+          "source_statement": "The first question in the final paragraph after Equation Twenty-Six on page five asks whether an ensemble above the authors’ constructed count can attain perfect adaptive post-measurement discrimination."
+        },
+        "dependencies": "The Lean target imports Mathlib for natural numbers, finite sums, complex matrices, positivity and trace. The mathematical correspondence uses Equations Two, Five, Twelve, Thirteen and Twenty-Six and the finite optimum in Theorem One.",
+        "domains": "Dimensions and counts are natural numbers. Labels and outcomes are finite. Priors are real, and states and effects are complex matrices over the common finite dimension.",
+        "evidence": {
+          "audit_sha256": "8825684070d2a63873ceef423dd9d1640faaf1c7a333e45fda1f22867c80b797",
+          "owner_pull_request": 1,
+          "proposal_sha256": "921c7c7dfeb95beebae2eb4082d9092b16fa93cb83f9ba95370fdf4f9a783c5b"
+        },
+        "nonvacuity": "The trine and qutrit examples and the orthogonal-block construction give perfect strategies at the quoted threshold. The frozen existential demands a strictly larger count.",
+        "preparer": "site-publication-62afa83e2d52b7d2c01ee33a195647154e116ce8",
+        "reviewer": "site-review-XUB9j8aVVgihzofYoiZ7MJcjzYaJl5MBNp2iKMN-rPU",
+        "source_sha256": "a7af96a4901b91fd3efa72b83f059f88b5a0189538b801a5bd6ecbb2c5f49d97",
+        "target_digest": "f41e63701f57ff9b503b1624762dd8750863df79c5c74d85c8ad0149ebaca976"
+      },
       "source": {
         "authors": [
           "Hanwool Lee",
@@ -35,7 +59,7 @@
         "revision": "62afa83e2d52b7d2c01ee33a195647154e116ce8",
         "sha256": "a7af96a4901b91fd3efa72b83f059f88b5a0189538b801a5bd6ecbb2c5f49d97"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f41e63701f57ff9b503b1624762dd8750863df79c5c74d85c8ad0149ebaca976"
     }
   }
