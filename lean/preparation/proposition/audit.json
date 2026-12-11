@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is in scope and has a unique trace-one density matrix. Proposition Three excludes above-threshold candidates in dimensions two and three.",
+      "clause": "dimension-and-threshold",
+      "conclusion": "The strict comparison places a candidate beyond the state count reached by the authors’ construction. The rest of the target demands a perfect strategy for that candidate.",
+      "definitions": "The paper uses the integer part of three halves of the dimension in Equation Twenty-Six. Lean natural division by the positive denominator two computes that integer part.",
+      "dependencies": "The interpretation uses natural arithmetic in Mathlib and Equation Twenty-Six of the fixed preprint.",
+      "hypotheses": "Dimension is explicitly positive. Strictly exceeding the integer part implies that the state count is positive and at least two.",
+      "nonvacuity": "The source gives concrete witnesses at equality starting in dimension two, and the strict inequality selects the first open question beyond those witnesses.",
+      "quantifiers": "The two initial existential variables range over natural dimensions and label counts, so a witness in any eligible dimension answers the first question.",
+      "scope_and_credit": "Lee and Heinosaari pose this existential question on page five. Their next sentence asks for the maximum as a function of dimension.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero-prior entry is outside the set of possible preparations. Reindexing that support is the interpretation of counting actual ensemble states.",
+      "clause": "active-priors",
+      "conclusion": "The same prior weights are used in the final success sum. Each label that can occur therefore contributes to the perfect-discrimination requirement.",
+      "definitions": "Each prior is a real probability for a possible preparation. The finite natural indexing of Fin n relabels the paper’s one-based set.",
+      "dependencies": "Page two defines the preparation probabilities, and page seven uses the Born probabilities of all counted states for the perfect-discrimination condition.",
+      "hypotheses": "Every counted label has positive weight and the prior weights sum to one. The normalization gives the total probability of the preparation experiment.",
+      "nonvacuity": "Uniform positive priors satisfy the conditions for every positive label count. The prior constraints allow the equal-weight examples in the paper.",
+      "quantifiers": "The prior is chosen existentially with the ensemble. Positivity holds universally on the finite type of labels.",
+      "scope_and_credit": "This clause formalizes the ensemble convention in Lee and Heinosaari’s preparation model and their supplementary communication-matrix argument.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension one the trace condition fixes the sole matrix entry to one. A family with two or more distinct such states is impossible.",
+      "clause": "distinct-density-matrices",
+      "conclusion": "The threshold counts separate density operators. Injectivity makes the cardinality of the label type equal to the number of distinct ensemble states.",
+      "definitions": "States are complex square matrices of size given by the dimension. A positive semidefinite matrix with trace one is a density operator.",
+      "dependencies": "The target uses Mathlib matrices, positive semidefiniteness, trace and injectivity. Equation Twenty-Seven and Lemma Four support the state and distinctness conventions.",
+      "hypotheses": "The target requires positivity, trace normalization and injectivity of the matrix family. These conditions allow mixed states and orthogonal states.",
+      "nonvacuity": "The trine example and the orthogonal-block construction give families of distinct normalized states in the same density-matrix model.",
+      "quantifiers": "The matrix family is chosen with the priors. The density conditions hold at each label and injectivity compares every pair of labels.",
+      "scope_and_credit": "The above-threshold question on page five ranges over state ensembles. The supplemental proof explicitly uses distinctness when ruling out identical pure states.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty outcome family sums to zero and cannot sum to the identity in positive dimension. A zero effect contributes zero to the success value.",
+      "clause": "finite-povm",
+      "conclusion": "Completeness normalizes the Born probabilities across outcomes for each state. The outcome type is the domain of the later query policy.",
+      "definitions": "Each effect is a positive semidefinite complex square matrix on the same space as the states. The sum of the effects is the identity matrix.",
+      "dependencies": "Page two describes positive operator-valued measures, and Equation Twelve starts with an arbitrary finite outcome count. Mathlib provides the matrix operations.",
+      "hypotheses": "The measurement consists of a finite family of effects, with completeness in matrix addition. Zero individual effects are permitted.",
+      "nonvacuity": "An identity-only measurement satisfies these measurement conditions. The paper’s trine example gives a more informative finite measurement for the adaptive strategy.",
+      "quantifiers": "The measurement and its finite outcome count are existential choices made with the ensemble. Positivity is required at every outcome.",
+      "scope_and_credit": "The choice of measurement is the one in Lee and Heinosaari’s adaptive model. The target leaves the number of outcomes variable.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict threshold gives at least two labels, so a bipartition separating both guesses can always be chosen, including on an outcome of zero probability.",
+      "clause": "outcome-dependent-guesses",
+      "conclusion": "Every choice of distinct guesses is implementable by separating the pair and assigning all other labels freely. Each guess is correct exactly when its chosen label was prepared.",
+      "definitions": "Fin 2 gives the two bit values. A pair of different labels can be put in different cells of an outcome-specific bipartition.",
+      "dependencies": "Equation Two gives the binary partition and Equation Five makes it depend on the outcome. Equation Twelve uses the outcome and bit as the two inputs to the guess.",
+      "hypotheses": "A truthful reply names the cell containing the preparation label, and a guess from that cell is used. The two disjoint cells enforce distinct guesses.",
+      "nonvacuity": "The paper gives the explicit separating partition for the two most likely labels at each outcome in the proof of Theorem One.",
+      "quantifiers": "One existential function chooses a label for every pair of measurement outcome and reply bit. The two returned labels must differ at each outcome.",
+      "scope_and_credit": "This is the adaptive post-measurement protocol of Lee and Heinosaari, with a single query and a single truthful reply.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero-probability outcome contributes zero. A preparation label unguessed at an outcome contributes an error if its Born probability there is positive.",
+      "clause": "perfect-success",
+      "conclusion": "Rearranging the two-term trace in Equation Twelve gives this sum. The value is one exactly when the strategy succeeds with certainty, and Equation Thirteen takes the maximum.",
+      "definitions": "Each summand is the prior of the guessed label times its Born probability for that measurement outcome. The trace of a product of two positive semidefinite matrices is real.",
+      "dependencies": "Equation Twelve supplies the success formula and Equations Ten, Eleven and Thirteen identify its attained optimum. The Mathlib trace is expressed by its real part in Lean.",
+      "hypotheses": "The two guesses are distinct at each outcome, so the sum counts each winning preparation and outcome event once. Matrix positivity and completeness give normalized nonnegative event probabilities.",
+      "nonvacuity": "The trine and orthogonal-block strategies exhibit attained value one at the construction threshold. Theorem One reduces optimality to a finite pair-indexed measurement.",
+      "quantifiers": "A single strategy must attain equality. Its value sums over every outcome and both bit values using the same chosen states, priors and guesses.",
+      "scope_and_credit": "The equality to one comes from the first question after Equation Twenty-Six. The paper’s comparison to pre-measurement guessing is a separate question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "921c7c7dfeb95beebae2eb4082d9092b16fa93cb83f9ba95370fdf4f9a783c5b",
+  "repository": "lean4human/L4H-20261211-220049-8A40-AdaptiveBinaryQueryPerfectDiscrimination",
+  "reviewer_operation": "site-review-XUB9j8aVVgihzofYoiZ7MJcjzYaJl5MBNp2iKMN-rPU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first question after Equation Twenty-Six has two essential requirements: the ensemble lies strictly beyond the construction threshold and its optimal adaptive success equals one. The first clause captures the threshold with existential natural dimensions and counts. The remaining clauses cover the paper’s active preparation labels, normalized density matrices and priors, finite measurement, and an outcome-dependent truthful binary query. At each outcome the two correct guesses lie in different cells, and any two distinct guesses can be placed in separate cells. Equations Twelve and Thirteen and the finite optimization in Theorem One then identify attained success one with the paper’s optimum one. This covers the whole first question and its claimed polarity.",
+  "source_digest": "a7af96a4901b91fd3efa72b83f059f88b5a0189538b801a5bd6ecbb2c5f49d97",
+  "target_id": "proposition"
+}
