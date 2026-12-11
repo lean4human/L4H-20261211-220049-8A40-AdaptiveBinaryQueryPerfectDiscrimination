@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-220049-8A40-AdaptiveBinaryQueryPerfectDiscrimination",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Do there exist positive integers $d$ and $n$ with $n>\\lfloor 3d/2\\rfloor$ and an ensemble of $n$ distinct states on $\\mathbb C^d$ whose labels can be identified with certainty using a quantum measurement followed by a single binary query chosen from the measurement outcome? Equivalently, can such an ensemble attain $P_{\\mathrm{post}}^{\\mathrm{adap}}=1$?\n\nLee and Heinosaari's construction attains $n=\\lfloor 3d/2\\rfloor$ in every dimension $d\\ge 2$.",
+          "title": "Can an adaptive binary query perfectly discriminate more states than in the Lee–Heinosaari construction?",
+          "value": "The question asks whether the number attained by the authors' construction can be exceeded while retaining perfect discrimination with one outcome-dependent bit."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $d$ 和 $n$，满足 $n>\\lfloor 3d/2\\rfloor$，以及一个由 $\\mathbb C^d$ 上 $n$ 个互异量子态组成的系综，使接收者先测量，再根据测量结果提出一次二元查询，就能以概率一确定制备标签？等价地，这样的系综能否达到 $P_{\\mathrm{post}}^{\\mathrm{adap}}=1$？\n\n李与海诺萨里的构造在每个维数 $d\\ge 2$ 都达到 $n=\\lfloor 3d/2\\rfloor$。",
+          "title": "自适应二元查询能否突破李与海诺萨里构造的完美判别态数？",
+          "value": "此题问在保留一次依测量结果而定的一比特查询及完美判别的条件下，能否超过原作者构造达到的态数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hanwool Lee",
+          "Teiko Heinosaari"
+        ],
+        "locator": "Maximal Number of Perfectly Distinguishable States, page five, first question in the closing paragraph after Equation Twenty-Six.",
+        "path": "README.md",
+        "prior_credit": "Hanwool Lee and Teiko Heinosaari give the construction in Equation Twenty-Six and ask in the following paragraph whether any ensemble can exceed its state count with the same adaptive protocol.",
+        "revision": "62afa83e2d52b7d2c01ee33a195647154e116ce8",
+        "sha256": "a7af96a4901b91fd3efa72b83f059f88b5a0189538b801a5bd6ecbb2c5f49d97"
+      },
+      "state": "preparing",
+      "target_digest": "f41e63701f57ff9b503b1624762dd8750863df79c5c74d85c8ad0149ebaca976"
+    }
+  }
 }
